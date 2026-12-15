@@ -1,4 +1,4 @@
-# GA-033 — Entrega de código do trabalho final (2026)
+# GA-033: Entrega de código do trabalho final (2026)
 
 Entregue pelo GitHub o código necessário para reproduzir todos os resultados do artigo. Use um framework atual de elementos finitos. A disciplina recomenda Firedrake e aceita alternativas como FEniCS (segunda recomendação), NGSolve, MFEM, FreeFEM, scikit-fem e deal.II.
 
