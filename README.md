@@ -16,7 +16,10 @@ Antes de enviar, teste as instruções em um clone novo, a partir de um ambiente
 
 Se usar Pixi, crie o manifesto `pixi.toml` na pasta do seu trabalho com `pixi init --format pixi` e adicione as dependências com `pixi add`. Inclua no Git o manifesto e o `pixi.lock`, que registra as versões resolvidas. [Instalação do Pixi](https://pixi.prefix.dev/latest/installation/) · [Primeiros passos com Pixi](https://pixi.prefix.dev/latest/first_workspace/)
 
-No seu `README.md`, indique `pixi install --locked` para recriar o ambiente em uma plataforma compatível, com as versões do `pixi.lock`. Se você definir uma tarefa chamada `reproduzir` no manifesto, documente `pixi run --locked reproduzir` para executá-la a partir da pasta do trabalho. [Referência de `pixi install`](https://pixi.prefix.dev/latest/reference/cli/pixi/install/) · [Referência de `pixi run`](https://pixi.prefix.dev/latest/reference/cli/pixi/run/)
+No seu `README.md`, indique `pixi install --locked` para recriar o ambiente em uma plataforma compatível, com as versões do `pixi.lock`. Se você definir uma tarefa chamada `reproduzir` no manifesto, documente `pixi run --locked reproduzir` para executá-la a partir da pasta do trabalho. Algumas referências para consulta: 
+
+- [Referência de `pixi install`](https://pixi.prefix.dev/latest/reference/cli/pixi/install/)
+- [Referência de `pixi run`](https://pixi.prefix.dev/latest/reference/cli/pixi/run/)
 
 ## Como enviar pelo GitHub
 
